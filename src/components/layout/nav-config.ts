@@ -14,10 +14,13 @@ import {
   MapPin,
   MessageSquare,
   Route,
+  ScrollText,
   Settings,
+  ShieldCheck,
   Star,
   Ticket,
   Users,
+  Wallet,
   type LucideIcon,
 } from "lucide-react";
 
@@ -59,6 +62,7 @@ export const NAV_GROUPS: NavGroup[] = [
       { label: "Routes", href: "/admin/transport/routes", icon: Route },
       { label: "Pickup Points", href: "/admin/transport/pickup-points", icon: MapPin },
       { label: "Trips", href: "/admin/transport/trips", icon: CalendarClock },
+      { label: "City to City Commission", href: "/admin/transport/commission", icon: Wallet },
     ],
   },
   {
@@ -89,6 +93,8 @@ export const NAV_GROUPS: NavGroup[] = [
     items: [
       { label: "Support", href: "/admin/support", icon: LifeBuoy },
       { label: "Reports", href: "/admin/reports", icon: ChartColumn },
+      { label: "Audit log", href: "/admin/audit-log", icon: ScrollText },
+      { label: "Security", href: "/admin/security", icon: ShieldCheck },
       { label: "Settings", href: "/admin/settings", icon: Settings },
     ],
   },
